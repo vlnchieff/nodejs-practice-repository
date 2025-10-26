@@ -2,18 +2,18 @@ const { calculateRectanglePerimeter } = require('../src/rectangleCalculator');
 
 describe('Rectangle Perimeter Calculator', () => {
 
-  // Unit Test 1: Test valid positive integer inputs
+  // Test valid positive integer inputs
   test('should correctly calculate perimeter with positive integers', () => {
     const length = 5;
     const width = 3;
-    const expectedPerimeter = 16; // 2 * (5 + 3)
+    const expectedPerimeter = 16;
 
     const result = calculateRectanglePerimeter(length, width);
 
     expect(result).toBe(expectedPerimeter);
   });
 
-  // Unit Test 2: Test valid decimal inputs
+  // Test valid decimal inputs
   test('should correctly calculate perimeter with decimal numbers', () => {
     const length = 10.5;
     const width = 7.25;
@@ -24,7 +24,7 @@ describe('Rectangle Perimeter Calculator', () => {
     expect(result).toBe(expectedPerimeter);
   });
 
-  // Unit Test 3: Test error handling for invalid inputs
+  //Test error handling for invalid inputs
   test('should throw error for negative or zero values', () => {
     // Test negative length
     expect(() => {
