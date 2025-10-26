@@ -1,17 +1,16 @@
 {
-  "name": "nodejs-practice-repository",
+  "name": "rectangle-perimeter-calculator",
   "version": "1.0.0",
-  "main": "index.js",
-  "directories": {
-    "test": "test"
-  },
+  "description": "A function to calculate rectangle perimeter with unit tests",
+  "main": "src/rectangleCalculator.js",
   "scripts": {
-    "test": "jest"
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
   },
-  "keywords": [],
-  "author": "Professor Krasso",
+  "keywords": ["rectangle", "perimeter", "calculator"],
+  "author": "",
   "license": "MIT",
-  "description": "",
   "devDependencies": {
     "jest": "^29.7.0"
   }
